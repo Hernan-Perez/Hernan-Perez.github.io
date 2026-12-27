@@ -21,6 +21,7 @@ h1, h2, h3 { font-weight: 700; font-stretch: 125%; line-height: 1.08; letter-spa
 p { max-width: 62ch; text-wrap: pretty; }
 a { color: inherit; text-decoration-color: var(--accent); text-decoration-thickness: 2px; text-underline-offset: .24em; }
 a:hover { color: var(--accent); }
+.nb { white-space: nowrap; }
 :focus-visible { outline: 3px solid var(--text); outline-offset: 3px; }
 .skip { position: absolute; left: -999px; }
 .skip:focus { left: 1rem; top: 1rem; background: var(--text); color: var(--bg); padding: .5rem 1rem; z-index: 9; }
