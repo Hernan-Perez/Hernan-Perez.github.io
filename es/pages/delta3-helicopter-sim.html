@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador AW109 de realidad mixta | Hernan Perez</title>
+  <meta name="description" content="Simulador de helicóptero AW109 en realidad mixta, certificado por la ANAC. Estación de instructor, instrumentos y visor por Hernan Perez en Delta3.">
+  <link rel="canonical" href="https://hernan-perez.github.io/es/pages/delta3-helicopter-sim.html">
+  <link rel="alternate" hreflang="en" href="https://hernan-perez.github.io/pages/delta3-helicopter-sim.html">
+  <link rel="alternate" hreflang="es" href="https://hernan-perez.github.io/es/pages/delta3-helicopter-sim.html">
+  <link rel="alternate" hreflang="x-default" href="https://hernan-perez.github.io/pages/delta3-helicopter-sim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Simulador AW109 de realidad mixta | Hernan Perez">
+  <meta property="og:description" content="Simulador de helicóptero AW109 en realidad mixta, certificado por la ANAC. Estación de instructor, instrumentos y visor por Hernan Perez en Delta3.">
+  <meta property="og:url" content="https://hernan-perez.github.io/es/pages/delta3-helicopter-sim.html">
+  <meta property="og:image" content="https://hernan-perez.github.io/assets/img/aw109-rig.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c0e11">
+  <link rel="icon" href="../../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="d3">
+  <a class="skip" href="#main">Ir al contenido</a>
+  <header class="bar"><div class="wrap">
+    <nav class="crumbs" aria-label="Principal">
+      <a href="../index.html">Hernan Perez</a>
+      <a class="in" href="../index.html#delta3">En Delta3</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+    <nav class="lang" aria-label="Idioma"><a href="../../pages/delta3-helicopter-sim.html" lang="en" hreflang="en">English</a><span aria-current="true">Español</span></nav>
+  </div></header>
+
+  <main id="main">
+    <div class="case-head"><div class="wrap">
+      <div>
+        <h1>Simulador AW109 de realidad mixta</h1>
+        <p class="lede">Una cabina física de AW109 donde el piloto ve sus propias manos y los instrumentos, y un mundo virtual por las ventanas.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Mi rol</dt><dd>Estación de instructor, comunicación con instrumentos, calibración del visor y del croma</dd></div>
+        <div><dt>Hecho en</dt><dd>Delta3, para Modena Air Service</dd></div>
+        <div><dt>Tecnología</dt><dd>Unity, X-Plane 11, Air Manager (Lua), Arduino, Varjo XR-3</dd></div>
+        <div><dt>Estado</dt><dd>Certificado por la ANAC, presentado en mayo de 2024</dd></div>
+      </dl>
+    </div></div>
+    <div class="lead"><section aria-label="Demo interactiva de croma">
+      <div class="wrap view-bar">
+        <p>Demo: el croma verde se recorta en vivo en el navegador. Con los botones se pasa de la cabina real a lo que ve el piloto.</p>
+        <div class="switch" role="group" aria-label="Vista por la ventana">
+          <button type="button" data-world="green" aria-pressed="true">Croma verde</button>
+          <button type="button" data-world="city" aria-pressed="false">Ciudad</button>
+        </div>
+      </div>
+      <div class="stage">
+        <img src="../../assets/img/hero-fallback.jpg" width="1200" height="900" alt="Cabina del simulador con una costa y una ciudad virtuales por la ventana">
+        <canvas hidden aria-hidden="true"></canvas>
+      </div>
+    </section></div>
+    <section class="wrap row">
+      <figure><img src="../../assets/img/aw109-ios.jpg" width="1920" height="1080" alt="Cuatro pantallas de la estación de instructor: menú, peso y balance, fallas y mapa" loading="lazy"><figcaption>Cuatro pantallas de la estación de instructor.</figcaption></figure>
+      <div><h2>Estación de instructor</h2><p>Desarrollé solo la aplicación con la que el instructor maneja la sesión: peso, combustible y clima antes del vuelo, y fallas durante el vuelo.</p><p>Está hecha en Unity, y lee y escribe señales de X-Plane en tiempo real.</p></div>
+    </section>
+    <section class="wrap row flip">
+      <figure><img src="../../assets/img/aw109-headset.jpg" width="1431" height="1080" alt="Vista desde el visor: cabina real, ciudad virtual" loading="lazy"><figcaption>Lo que ve el piloto. La cabina es real, la ciudad no.</figcaption></figure>
+      <div><h2>Realidad mixta</h2><p>Hice toda la calibración y optimización del Varjo XR-3: colores del croma, ajustes de las cámaras externas y máscaras para las zonas que nunca se deben recortar, como las pantallas de los instrumentos.</p><p>La demo del principio de esta página usa la misma idea.</p></div>
+    </section>
+    <section class="wrap row">
+      <img src="../../assets/img/aw109-controls.jpg" width="1600" height="900" alt="Panel de instrumentos y controles físicos del AW109, con el visor Varjo sobre el asiento" loading="lazy">
+      <div><h2>Instrumentos</h2><p>Los controles físicos funcionan con placas Arduino. Escribí los scripts en Lua que los conectan con X-Plane a través de Air Manager.</p><p>También recreé los indicadores que se ven en las pantallas del panel, cada uno alimentado con datos en vivo del simulador.</p></div>
+    </section>
+    <div class="wrap plain"><button class="yt" type="button" data-id="A_mR1nkdaJU" data-title="Simulador AW109"><img src="../../assets/img/aw109-rig.jpg" width="1200" height="800" alt="" loading="lazy"><span>Ver video: Simulador AW109</span></button></div>
+    <div class="wrap plain"><h2>En la prensa</h2><ul><li><a href="https://www.infobae.com/economia/networking/2024/05/30/gruppo-modena-presento-un-simulador-de-helicoptero-que-usa-realidad-mixta/">Infobae: Gruppo Modena presentó un simulador de helicóptero que usa realidad mixta</a></li><li><a href="https://ar.motor1.com/news/722187/modena-air-cristiano-rattazzi-simulador/">Motor1: Modena Air y su simulador</a></li></ul></div>
+  </main>
+
+  <nav class="next d3" aria-label="Proyecto siguiente"><a class="wrap" href="industrial-vr.html"><span>Proyecto siguiente en Delta3</span><strong>Entrenamiento industrial en VR</strong></a></nav>
+  <footer class="contact" id="contact">
+    <h2>Contacto</h2>
+    <a class="mail" href="mailto:hernanperez.dev@gmail.com">hernanperez.dev@gmail.com</a>
+    <ul class="links">
+      <li><a class="icon" href="https://www.linkedin.com/in/perez-hernan/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 -1536 1536 1792" aria-hidden="true"><path transform="scale(1 -1)" d="M349 911v-991h-330v991h330zM370 1217q1 -73 -50.5 -122t-135.5 -49h-2q-82 0 -132 49t-50 122q0 74 51.5 122.5t134.5 48.5t133 -48.5t51 -122.5zM1536 488v-568h-329v530q0 105 -40.5 164.5t-126.5 59.5q-63 0 -105.5 -34.5t-63.5 -85.5q-11 -30 -11 -81v-553h-329 q2 399 2 647t-1 296l-1 48h329v-144h-2q20 32 41 56t56.5 52t87 43.5t114.5 15.5q171 0 275 -113.5t104 -332.5z"/></svg></a></li>
+      <li><a class="icon" href="https://github.com/Hernan-Perez" aria-label="GitHub" title="GitHub"><svg viewBox="0 -1536 1536 1792" aria-hidden="true"><path transform="scale(1 -1)" d="M1536 640q0 -251 -146.5 -451.5t-378.5 -277.5q-27 -5 -39.5 7t-12.5 30v211q0 97 -52 142q57 6 102.5 18t94 39t81 66.5t53 105t20.5 150.5q0 121 -79 206q37 91 -8 204q-28 9 -81 -11t-92 -44l-38 -24q-93 26 -192 26t-192 -26q-16 11 -42.5 27t-83.5 38.5t-86 13.5 q-44 -113 -7 -204q-79 -85 -79 -206q0 -85 20.5 -150t52.5 -105t80.5 -67t94 -39t102.5 -18q-40 -36 -49 -103q-21 -10 -45 -15t-57 -5t-65.5 21.5t-55.5 62.5q-19 32 -48.5 52t-49.5 24l-20 3q-21 0 -29 -4.5t-5 -11.5t9 -14t13 -12l7 -5q22 -10 43.5 -38t31.5 -51l10 -23 q13 -38 44 -61.5t67 -30t69.5 -7t55.5 3.5l23 4q0 -38 0.5 -89t0.5 -54q0 -18 -13 -30t-40 -7q-232 77 -378.5 277.5t-146.5 451.5q0 209 103 385.5t279.5 279.5t385.5 103t385.5 -103t279.5 -279.5t103 -385.5z"/></svg></a></li>
+      <li><a class="icon" href="https://zhalgur.com">Zhalgur Games</a></li>
+    </ul>
+  </footer>
+  <script type="module" src="../../assets/js/chroma.js"></script>
+  <script type="module" src="../../assets/js/site.js"></script>
+</body>
+</html>

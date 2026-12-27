@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador Bell 206 para el Ejército Argentino | Hernan Perez</title>
+  <meta name="description" content="Simulador de helicóptero Bell 206 en realidad mixta para la Aviación de Ejército. Estación de instructor e integración con X-Plane por Hernan Perez en Delta3.">
+  <link rel="canonical" href="https://hernan-perez.github.io/es/pages/bell-206.html">
+  <link rel="alternate" hreflang="en" href="https://hernan-perez.github.io/pages/bell-206.html">
+  <link rel="alternate" hreflang="es" href="https://hernan-perez.github.io/es/pages/bell-206.html">
+  <link rel="alternate" hreflang="x-default" href="https://hernan-perez.github.io/pages/bell-206.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Simulador Bell 206 para el Ejército Argentino | Hernan Perez">
+  <meta property="og:description" content="Simulador de helicóptero Bell 206 en realidad mixta para la Aviación de Ejército. Estación de instructor e integración con X-Plane por Hernan Perez en Delta3.">
+  <meta property="og:url" content="https://hernan-perez.github.io/es/pages/bell-206.html">
+  <meta property="og:image" content="https://hernan-perez.github.io/assets/img/b206-day.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c0e11">
+  <link rel="icon" href="../../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
+  <link rel="stylesheet" href="../../assets/css/site.css">
+</head>
+<body class="d3">
+  <a class="skip" href="#main">Ir al contenido</a>
+  <header class="bar"><div class="wrap">
+    <nav class="crumbs" aria-label="Principal">
+      <a href="../index.html">Hernan Perez</a>
+      <a class="in" href="../index.html#delta3">En Delta3</a>
+      <a href="#contact">Contacto</a>
+    </nav>
+    <nav class="lang" aria-label="Idioma"><a href="../../pages/bell-206.html" lang="en" hreflang="en">English</a><span aria-current="true">Español</span></nav>
+  </div></header>
+
+  <main id="main">
+    <div class="case-head"><div class="wrap">
+      <div>
+        <h1>Simulador Bell 206 para el Ejército Argentino</h1>
+        <p class="lede">El paso siguiente al AW109: otra aeronave, un visor más nuevo y una nueva generación de la estación de instructor.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Mi rol</dt><dd>Estación de instructor, integración de X-Plane con la electrónica de la cabina, calibración del visor y del croma</dd></div>
+        <div><dt>Hecho en</dt><dd>Delta3, para el Ejército Argentino</dd></div>
+        <div><dt>Equipo</dt><dd>Al menos 15 personas de Delta3. La estación de instructor la desarrollé solo</dd></div>
+        <div><dt>Tecnología</dt><dd>Unity, X-Plane 12, Varjo XR-4 Focal Edition</dd></div>
+        <div><dt>Estado</dt><dd>En servicio en Campo de Mayo, presentado a la prensa en mayo de 2026</dd></div>
+      </dl>
+    </div></div>
+    <div class="lead"><video data-loop muted loop playsinline preload="none" width="1280" height="960" poster="../../assets/img/b206-day.jpg" src="../../assets/video/b206.mp4" aria-label="Vuelo en el simulador Bell 206 de día, de noche y con nubes"></video></div>
+    <div class="wrap wide"><figure><img src="../../assets/img/b206-cabin.jpg" width="2200" height="1257" alt="Cabina del simulador Bell 206 con insignias del Ejército Argentino frente a una pared de croma azul" loading="lazy"><figcaption>La cabina del simulador. Arriba, lo que ve el piloto en vuelo.</figcaption></figure></div>
+    <section class="wrap row">
+      <figure><img src="../../assets/img/b206-ios.jpg" width="2406" height="1356" alt="Cuatro pantallas de la estación de instructor del Bell 206: mapa, fallas, análisis de vuelo, combustible y carga" loading="lazy"><figcaption>Mapa, fallas, análisis de vuelo, y combustible y carga, con X-Plane conectado.</figcaption></figure>
+      <div><h2>Estación de instructor</h2><p>Desarrollé la aplicación en Unity con la que los instructores preparan y controlan cada vuelo: posición, clima, combustible y carga, planes de vuelo y fallas. Lo siguen en vivo en el mapa y con los datos de motor y de vuelo.</p><p>Intercambia datos con X-Plane por red, así que puede correr en su propia computadora.</p></div>
+    </section>
+    <section class="wrap row flip">
+      <figure><img src="../../assets/img/b206-panel.jpg" width="1800" height="1014" alt="Panel de instrumentos, radios y controles de vuelo físicos del simulador Bell 206" loading="lazy"><figcaption>El panel y los controles físicos.</figcaption></figure>
+      <div><h2>De la cabina a X-Plane</h2><p>El panel, las llaves y los controles son hardware real. Los integré con X-Plane 12: entre 100 y 200 señales de la electrónica de la cabina.</p><p>Lo más difícil fue la lógica de los circuit breakers. Cada uno alimenta ciertos sistemas, así que al sacarlo tienen que caer los que corresponden.</p><p>Ajustamos sistemas y funciones con el feedback de pilotos militares, para que se comporten como en la aeronave real.</p></div>
+    </section>
+    <section class="wrap row">
+      <figure><img src="../../assets/img/b206-night.jpg" width="1600" height="1200" alt="Aproximación nocturna a una pista iluminada desde la cabina del Bell 206" loading="lazy"><figcaption>Pista de noche, capturada desde el visor. La cabina es real, la pista es X-Plane.</figcaption></figure>
+      <div><h2>Calibración del visor y del croma</h2><p>La sala está pintada de azul croma. Las cámaras del visor muestran la cabina real y reemplazan todo lo azul por la simulación.</p><p>Hice toda la calibración del Varjo XR-4 Focal Edition y del croma. El objetivo era la calidad de imagen: niveles de luz correctos para lo que se ve en el visor, y un croma sin ruido ni manchas.</p><p>También ajusté la configuración de X-Plane para mejorar el rendimiento.</p></div>
+    </section>
+    <div class="wrap pair"><figure><img src="../../assets/img/b206-room.jpg" width="1600" height="900" alt="Cabina del simulador en una sala de croma azul, junto al puesto del instructor" loading="lazy"><figcaption>La cabina y el puesto del instructor en la sala de croma.</figcaption></figure><figure><img src="../../assets/img/b206-seats.jpg" width="1600" height="900" alt="Interior de la cabina, con el visor Varjo colgado junto al asiento" loading="lazy"><figcaption>Interior de la cabina, con el visor a mano.</figcaption></figure></div>
+    <div class="wrap plain"><h2>En la prensa</h2><ul><li><a href="https://gordosdefensa.com/el-ecosistema-de-simuladores-de-vuelo-del-ejercito-argentino/">Gordos Defensa: el ecosistema de simuladores de vuelo del Ejército Argentino</a></li></ul></div>
+  </main>
+
+  <nav class="next d3" aria-label="Proyecto siguiente"><a class="wrap" href="delta3-helicopter-sim.html"><span>Proyecto siguiente en Delta3</span><strong>Simulador AW109 de realidad mixta</strong></a></nav>
+  <footer class="contact" id="contact">
+    <h2>Contacto</h2>
+    <a class="mail" href="mailto:hernanperez.dev@gmail.com">hernanperez.dev@gmail.com</a>
+    <ul class="links">
+      <li><a class="icon" href="https://www.linkedin.com/in/perez-hernan/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 -1536 1536 1792" aria-hidden="true"><path transform="scale(1 -1)" d="M349 911v-991h-330v991h330zM370 1217q1 -73 -50.5 -122t-135.5 -49h-2q-82 0 -132 49t-50 122q0 74 51.5 122.5t134.5 48.5t133 -48.5t51 -122.5zM1536 488v-568h-329v530q0 105 -40.5 164.5t-126.5 59.5q-63 0 -105.5 -34.5t-63.5 -85.5q-11 -30 -11 -81v-553h-329 q2 399 2 647t-1 296l-1 48h329v-144h-2q20 32 41 56t56.5 52t87 43.5t114.5 15.5q171 0 275 -113.5t104 -332.5z"/></svg></a></li>
+      <li><a class="icon" href="https://github.com/Hernan-Perez" aria-label="GitHub" title="GitHub"><svg viewBox="0 -1536 1536 1792" aria-hidden="true"><path transform="scale(1 -1)" d="M1536 640q0 -251 -146.5 -451.5t-378.5 -277.5q-27 -5 -39.5 7t-12.5 30v211q0 97 -52 142q57 6 102.5 18t94 39t81 66.5t53 105t20.5 150.5q0 121 -79 206q37 91 -8 204q-28 9 -81 -11t-92 -44l-38 -24q-93 26 -192 26t-192 -26q-16 11 -42.5 27t-83.5 38.5t-86 13.5 q-44 -113 -7 -204q-79 -85 -79 -206q0 -85 20.5 -150t52.5 -105t80.5 -67t94 -39t102.5 -18q-40 -36 -49 -103q-21 -10 -45 -15t-57 -5t-65.5 21.5t-55.5 62.5q-19 32 -48.5 52t-49.5 24l-20 3q-21 0 -29 -4.5t-5 -11.5t9 -14t13 -12l7 -5q22 -10 43.5 -38t31.5 -51l10 -23 q13 -38 44 -61.5t67 -30t69.5 -7t55.5 3.5l23 4q0 -38 0.5 -89t0.5 -54q0 -18 -13 -30t-40 -7q-232 77 -378.5 277.5t-146.5 451.5q0 209 103 385.5t279.5 279.5t385.5 103t385.5 -103t279.5 -279.5t103 -385.5z"/></svg></a></li>
+      <li><a class="icon" href="https://zhalgur.com">Zhalgur Games</a></li>
+    </ul>
+  </footer>
+  <script type="module" src="../../assets/js/site.js"></script>
+</body>
+</html>

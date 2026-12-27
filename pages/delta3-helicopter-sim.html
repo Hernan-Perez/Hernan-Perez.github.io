@@ -1,142 +1,91 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <meta
-      name="viewport"
-      content="width=device-width, initial-scale=1, shrink-to-fit=no"
-    />
-    <meta name="description" content="Hernan Perez Portfolio" />
-    <meta name="author" content="Hernan Perez" />
-    <link
-      href="https://fonts.googleapis.com/css?family=Lato:100,300,400,700,900"
-      rel="stylesheet"
-    />
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>AW109 mixed reality simulator | Hernan Perez</title>
+  <meta name="description" content="Mixed reality AW109 helicopter simulator for pilot training, certified by ANAC. Instructor station, instruments and headset setup by Hernan Perez at Delta3.">
+  <link rel="canonical" href="https://hernan-perez.github.io/pages/delta3-helicopter-sim.html">
+  <link rel="alternate" hreflang="en" href="https://hernan-perez.github.io/pages/delta3-helicopter-sim.html">
+  <link rel="alternate" hreflang="es" href="https://hernan-perez.github.io/es/pages/delta3-helicopter-sim.html">
+  <link rel="alternate" hreflang="x-default" href="https://hernan-perez.github.io/pages/delta3-helicopter-sim.html">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="AW109 mixed reality simulator | Hernan Perez">
+  <meta property="og:description" content="Mixed reality AW109 helicopter simulator for pilot training, certified by ANAC. Instructor station, instruments and headset setup by Hernan Perez at Delta3.">
+  <meta property="og:url" content="https://hernan-perez.github.io/pages/delta3-helicopter-sim.html">
+  <meta property="og:image" content="https://hernan-perez.github.io/assets/img/aw109-rig.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c0e11">
+  <link rel="icon" href="../assets/img/icon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..700&amp;display=swap">
+  <link rel="stylesheet" href="../assets/css/site.css">
+</head>
+<body class="d3">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar"><div class="wrap">
+    <nav class="crumbs" aria-label="Main">
+      <a href="../index.html">Hernan Perez</a>
+      <a class="in" href="../index.html#delta3">At Delta3</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <nav class="lang" aria-label="Language"><span aria-current="true">English</span><a href="../es/pages/delta3-helicopter-sim.html" lang="es" hreflang="es">Español</a></nav>
+  </div></header>
 
-    <title>AW109 Helicopter Simulator</title>
-
-    <!-- Bootstrap core CSS -->
-    <link href="../vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-
-    <!-- Additional CSS Files -->
-    <link rel="stylesheet" href="../assets/css/fontawesome.css" />
-    <link rel="stylesheet" href="../assets/css/templatemo-style.css" />
-    <link rel="stylesheet" href="../assets/css/owl.css" />
-    <link rel="stylesheet" href="../assets/css/lightbox.css" />
-  </head>
-
-  <body>
-    <div id="page-wraper">
-      <section class="about-me" data-section="section1">
-        <div class="container">
-          <div class="section-heading">
-            <h2>AW109 Helicopter Simulator</h2>
-            <div class="line-dec"></div>
-            <span>
-			Delta3 partnered with Modena Air Service to develop an advanced AW109 Helicopter Simulator for pilot training and certification. The project extended over a year and focused on delivering a highly immersive and realistic simulation experience.
-			<br><br>
-
-			Using X-Plane 11 as a base software, the simulator features a custom helicopter model with meticulously tuned physics parameters and logic adapted to mimic the AW109's behavior accurately. It incorporates a Varjo XR-3 headset to blend the physical cockpit with a virtual background using chroma screen and virtual masks.
-			<br><br>
-
-			Certified by the Argentinian National Civil Aviation Administration (ANAC), this simulator is among the first in the world to receive certification for mixed reality implementation. Its significance lies in offering enhanced training efficacy, cost savings, and technological innovation in aviation simulation.
-			<br><br>
-			<b>Below are outlined the specific roles I have undertaken.</b>
-			</span>
-          </div>
-          <div class="left-image-post">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="left-image">
-                  <img src="../assets/images/delta3-helicpoter-1.jpg" alt="" />
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="right-text">
-				  <h4>Instruments communication</h4>
-                  <p>
-                     I utilized Air Manager software to undertake two key roles within the project. Initially, I programmed the communication between the physical instruments (utilizing Arduinos) and the X-Plane Software through Lua scripts. 
-					 <br><br>
-					Following that, I focused on the replication of each instrument indicator to be shown on the multiple cockpit screens. This involved programming lua scripts on Air Manager, reading signals from X-Plane and incorporating the corresponding images, all aimed at achieving accurate replication of helicopter instrument indicators.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
-		  <div class="right-image-post">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="left-text">
-                  <h4>Instructor Operating Station (IOS) </h4>
-                  <p>
-					In addition to my other responsibilities, I developed an Instructor Operating Station (IOS) software. The IOS serves as a tool for instructors to configure flight parameters such as weight, fuel, and weather, as well as to introduce mid-flight failures.
-					<br><br>
-					This IOS application is developed using Unity and establishes a connection with X-Plane 11, enabling real-time reading and writing of signals.
-                  </p>
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="right-image">
-                  <img src="../assets/images/IOS-low.jpg" alt="" />
-                </div>
-              </div>
-            </div>
-          </div>
-		  
-		  <div class="right-image-post">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="left-text">
-				</div>
-			  </div>
-			</div>
-		  </div>
-		  
-		  <div class="left-image-post">
-            <div class="row">
-              <div class="col-md-6">
-                <div class="left-image">
-                  <img src="../assets/images/delta3-helicpoter-2.jpg" alt="" />
-                </div>
-              </div>
-              <div class="col-md-6">
-                <div class="right-text">
-				  <h4>Varjo XR-3 chroma and masks setup</h4>
-                  <p>
-					I led the configuration of the mixed reality feature for the Varjo XR-3 Headset. This involved utilizing Varjo Base and Varjo Lab Tools to set up chroma colors, adjust external camera settings, and apply specific masks to exclude chroma computations in designated areas.
-                  </p>
-                </div>
-              </div>
-            </div>
-          </div>
+  <main id="main">
+    <div class="case-head"><div class="wrap">
+      <div>
+        <h1>AW109 mixed reality simulator</h1>
+        <p class="lede">A physical AW109 cockpit where the pilot sees their own hands and instruments, and a virtual world outside the windows.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>My role</dt><dd>Instructor station, instrument communication, headset and chroma calibration</dd></div>
+        <div><dt>Made at</dt><dd>Delta3, for Modena Air Service</dd></div>
+        <div><dt>Built with</dt><dd>Unity, X-Plane 11, Air Manager (Lua), Arduino, Varjo XR-3</dd></div>
+        <div><dt>Status</dt><dd>Certified by ANAC, presented in May 2024</dd></div>
+      </dl>
+    </div></div>
+    <div class="lead"><section aria-label="Interactive chroma key demo">
+      <div class="wrap view-bar">
+        <p>Try it: the green screen is keyed out live in your browser. Switch between the real cabin and what the pilot sees.</p>
+        <div class="switch" role="group" aria-label="View outside the window">
+          <button type="button" data-world="green" aria-pressed="true">Green screen</button>
+          <button type="button" data-world="city" aria-pressed="false">City</button>
         </div>
-      </section>
+      </div>
+      <div class="stage">
+        <img src="../assets/img/hero-fallback.jpg" width="1200" height="900" alt="Helicopter simulator cockpit with a virtual coastline and city outside the windows">
+        <canvas hidden aria-hidden="true"></canvas>
+      </div>
+    </section></div>
+    <section class="wrap row">
+      <figure><img src="../assets/img/aw109-ios.jpg" width="1920" height="1080" alt="Four screens of the instructor station: main menu, weight and balance, failures and map" loading="lazy"><figcaption>Four screens of the instructor station.</figcaption></figure>
+      <div><h2>Instructor station</h2><p>I developed, on my own, the application the instructor uses to run a session: weight, fuel and weather before the flight, and failures in the middle of it.</p><p>It is made in Unity and reads and writes simulator signals in X-Plane in real time.</p></div>
+    </section>
+    <section class="wrap row flip">
+      <figure><img src="../assets/img/aw109-headset.jpg" width="1431" height="1080" alt="View through the headset: real cockpit, virtual city" loading="lazy"><figcaption>What the pilot sees. The cockpit is real, the city is not.</figcaption></figure>
+      <div><h2>Mixed reality</h2><p>I did all the calibration and tuning of the Varjo XR-3: chroma colors, external camera settings, and masks for the areas that must never be keyed, such as the instrument screens.</p><p>The demo at the top of this page works on the same idea.</p></div>
+    </section>
+    <section class="wrap row">
+      <img src="../assets/img/aw109-controls.jpg" width="1600" height="900" alt="AW109 instrument panel and physical controls, with the Varjo headset on the seat" loading="lazy">
+      <div><h2>Instruments</h2><p>The physical controls run on Arduino boards. I wrote the Lua scripts that connect them to X-Plane through Air Manager.</p><p>I also recreated the cockpit indicators shown on the panel screens, each one driven by live data from the simulator.</p></div>
+    </section>
+    <div class="wrap plain"><button class="yt" type="button" data-id="A_mR1nkdaJU" data-title="AW109 simulator"><img src="../assets/img/aw109-rig.jpg" width="1200" height="800" alt="" loading="lazy"><span>Play video: AW109 simulator</span></button></div>
+    <div class="wrap plain"><h2>In the press</h2><ul><li><a href="https://www.infobae.com/economia/networking/2024/05/30/gruppo-modena-presento-un-simulador-de-helicoptero-que-usa-realidad-mixta/">Infobae: Gruppo Modena presents a mixed reality helicopter simulator</a> (Spanish)</li><li><a href="https://ar.motor1.com/news/722187/modena-air-cristiano-rattazzi-simulador/">Motor1: Modena Air and its simulator</a> (Spanish)</li></ul></div>
+  </main>
 
-		
-
-      <section class="my-work" data-section="section2">
-        <div class="container">
-          <div class="section-heading">
-			<h2>Related news</h2>
-			<div class="row">
-			 <ul>
-			  <li><a href="https://www.infobae.com/economia/networking/2024/05/30/gruppo-modena-presento-un-simulador-de-helicoptero-que-usa-realidad-mixta/" target="_blank">- https://www.infobae.com/economia/networking/2024/05/30/gruppo-modena-presento-un-simulador-de-helicoptero-que-usa-realidad-mixta/</a></li>
-			  <br><br>
-			  <li><a href="https://ar.motor1.com/news/722187/modena-air-cristiano-rattazzi-simulador/" target="_blank">- https://ar.motor1.com/news/722187/modena-air-cristiano-rattazzi-simulador/</a></li>
-			</ul> 
-			</div>
-			<br><br>
-            <h2>Videos</h2>
-            <div class="line-dec"></div>
-          
-			<iframe class="youtube-player" type="text/html" width="100%" height="480px"
-				src="https://www.youtube.com/embed/A_mR1nkdaJU">
-			</iframe>
-			
-			
-		   </div>
-        </div>
-      </section>
-    </div>
-  </body>
+  <nav class="next d3" aria-label="Next project"><a class="wrap" href="industrial-vr.html"><span>Next project at Delta3</span><strong>Industrial VR training</strong></a></nav>
+  <footer class="contact" id="contact">
+    <h2>Get in touch</h2>
+    <a class="mail" href="mailto:hernanperez.dev@gmail.com">hernanperez.dev@gmail.com</a>
+    <ul class="links">
+      <li><a class="icon" href="https://www.linkedin.com/in/perez-hernan/" aria-label="LinkedIn" title="LinkedIn"><svg viewBox="0 -1536 1536 1792" aria-hidden="true"><path transform="scale(1 -1)" d="M349 911v-991h-330v991h330zM370 1217q1 -73 -50.5 -122t-135.5 -49h-2q-82 0 -132 49t-50 122q0 74 51.5 122.5t134.5 48.5t133 -48.5t51 -122.5zM1536 488v-568h-329v530q0 105 -40.5 164.5t-126.5 59.5q-63 0 -105.5 -34.5t-63.5 -85.5q-11 -30 -11 -81v-553h-329 q2 399 2 647t-1 296l-1 48h329v-144h-2q20 32 41 56t56.5 52t87 43.5t114.5 15.5q171 0 275 -113.5t104 -332.5z"/></svg></a></li>
+      <li><a class="icon" href="https://github.com/Hernan-Perez" aria-label="GitHub" title="GitHub"><svg viewBox="0 -1536 1536 1792" aria-hidden="true"><path transform="scale(1 -1)" d="M1536 640q0 -251 -146.5 -451.5t-378.5 -277.5q-27 -5 -39.5 7t-12.5 30v211q0 97 -52 142q57 6 102.5 18t94 39t81 66.5t53 105t20.5 150.5q0 121 -79 206q37 91 -8 204q-28 9 -81 -11t-92 -44l-38 -24q-93 26 -192 26t-192 -26q-16 11 -42.5 27t-83.5 38.5t-86 13.5 q-44 -113 -7 -204q-79 -85 -79 -206q0 -85 20.5 -150t52.5 -105t80.5 -67t94 -39t102.5 -18q-40 -36 -49 -103q-21 -10 -45 -15t-57 -5t-65.5 21.5t-55.5 62.5q-19 32 -48.5 52t-49.5 24l-20 3q-21 0 -29 -4.5t-5 -11.5t9 -14t13 -12l7 -5q22 -10 43.5 -38t31.5 -51l10 -23 q13 -38 44 -61.5t67 -30t69.5 -7t55.5 3.5l23 4q0 -38 0.5 -89t0.5 -54q0 -18 -13 -30t-40 -7q-232 77 -378.5 277.5t-146.5 451.5q0 209 103 385.5t279.5 279.5t385.5 103t385.5 -103t279.5 -279.5t103 -385.5z"/></svg></a></li>
+      <li><a class="icon" href="https://zhalgur.com">Zhalgur Games</a></li>
+    </ul>
+  </footer>
+  <script type="module" src="../assets/js/chroma.js"></script>
+  <script type="module" src="../assets/js/site.js"></script>
+</body>
 </html>
